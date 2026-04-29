@@ -1,0 +1,154 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>calculator</title> 
+</head> 
+<style> 
+    .container{ 
+        background-color: rgb(0, 2, 2); 
+        color: rgb(247, 5, 5); 
+        width: 350px; 
+        height: 600px; 
+        border-radius: 12px; 
+        margin-left: 10px; 
+        padding-left: 7px; 
+        font-size: 20px; 
+        text-align: center; 
+        border-color: rgb(6, 42, 243); 
+        border: solid 4px; 
+ 
+    } 
+    button{ 
+        color: black; 
+        width: 70px; 
+        height: 50px; 
+        border: solid rgb(5, 191, 238); 
+        border-radius: 8px; 
+        font-size: 27px; 
+        column-gap: 10px; 
+        border: none; 
+        margin-bottom: 7px; 
+        margin-left: 5px; 
+        margin-right: 5px; 
+        font-weight: bold; 
+         
+    } 
+ 
+    .button :hover{ 
+        background-color: rgb(19, 212, 212); 
+        box-shadow: 4px 4px 11px 2px whitesmoke; 
+ 
+    } 
+ 
+    p{ 
+        font-size: 20px; 
+        text-align: center; 
+        margin-right: 10px; 
+ 
+    } 
+ 
+     
+    #textarea{ 
+        background-color: rgb(204, 198, 198); 
+        border-radius: 10px; 
+        margin-top: 10px; 
+        color: rgb(3, 1, 1); 
+        font-size: 20px; 
+        font-weight: bold; 
+        width: 90%; 
+        margin-left: 10px; 
+        margin-right: 10px; 
+        border: solid 7px rgb(7, 237, 253); 
+ 
+    } 
+    .industry{ 
+        background-color: rgb(250, 71, 0); 
+        color: whitesmoke; 
+        border-radius: 3px; 
+        border: 3px; 
+ 
+         
+    } 
+</style> 
+<body> 
+    <div class="container"> 
+    <textarea name="CASIO" id="textarea" cols="33" rows="5">CASIO</textarea> 
+    <div class="industry"> 
+    <p>INNOCENT PRODUCTION</p> 
+</div> 
+ 
+    <div class="button"> 
+        <button class="operator" id="del" onclick="ShowNumber(Del)" 
+style="color: white; background-color: red">DEL</button> 
+        <button class="%" id="%" onclick="ShowNumber('%')" style="background
+color: orange">%</button> 
+        <button class="^" id="^" onclick="ShowNumber('^')" style="background
+color: orange">^</button> 
+        <button class="+" id="+" onclick="ShowNumber('+')" style="width: 70px; 
+height: 50px; background-color: rgb(3, 28, 255)">+</button> 
+    </div> 
+    <br> 
+ 
+    <div class="button"> 
+        <button class="del" id="del" onclick="ShowNumber('7')" 
+style="background-color: whitesmoke">7</button> 
+        <button class="%" id="%" onclick="ShowNumber('8')" style="background
+color: whitesmoke">8</button> 
+        <button class="^" id="^" onclick="ShowNumber(9)" style="background
+color: whitesmoke">9</button> 
+        <button class="operator" id="operator" onclick="ShowNumber('-')" 
+style=" width: 70px; height: 50px; background-color: rgb(22, 6, 250)">
+</button> 
+    </div> 
+ 
+    <br> 
+ 
+    <div class="button"> 
+        <button class="del" id="del" onclick="ShowNumber('4')" 
+style="background-color: whitesmoke">4</button> 
+        <button class="%" id="%" onclick="ShowNumber('5')" style="background
+color: whitesmoke">5</button> 
+        <button class="^" id="^" onclick="ShowNumber('6')" style="background
+color: whitesmoke">6</button> 
+        <button class="operator" id="operator" onclick="ShowNumber('*')" 
+style="width: 70px; height: 50px; background-color: rgb(4, 0, 253)">*</button> 
+    </div> 
+ 
+    <br> 
+ 
+    <div class="button"> 
+        <button class="del" id="1" onclick="ShowNumber('1')" 
+style="background-color: whitesmoke">1</button> 
+        <button class="%" id="2" onclick="ShowNumber('2')" style="background
+color: whitesmoke">2</button> 
+        <button class="^" id="3" onclick="ShowNumber('3')" style="background
+color: whitesmoke">3</button> 
+        <button class="operator" id="operator" onclick="ShowNumber('/')" 
+style="width: 70px; height: 50px; background-color: rgb(43, 9, 
+236)">/</button> 
+    </div> 
+    <br> 
+ 
+    <div class="button"> 
+        <button class="0" id="0" onclick="ShowNumber('0')" style="width: 
+150px; height: 50px; background-color: greenyellow">0</button> 
+        <button class="calculate" id="calculate" onclick="ShowNumber('=')" 
+style="width: 150px; height: 50px; background-color: rgb(235, 56, 
+24)">=</button> 
+         
+    </div> 
+</div> 
+<script>cal.js</script> 
+<script> 
+function calculate(){ 
+let operator = document.getElementById('operator').value; 
+let calculation = eval(sums); 
+textarea.value = calculation; 
+} 
+function  
+</script> 
+</body> 
+</html>
